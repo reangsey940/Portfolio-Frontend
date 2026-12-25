@@ -42,16 +42,16 @@ import serverWhiteIcon from './assets/serverWhiteIcon.png'
 function Skill() {
     return (
         <section className='max-w-6xl w-full m-auto mt-25 px-5 sm:px-10 xl:px-0' id='skill'>
-            <div className='flex justify-between flex-col xs:flex-row mb-5 xs-mb-0'>
-                <div className='w-full xs:w-3/5 xl:w-4/5'>
+            <div className='flex justify-between flex-col sm:flex-row mb-5 xs-mb-0'>
+                <div className='w-full sm:w-3/5'>
                     <span className='bg-black/10 rounded-full py-0.5 px-3 pb-1'>SKILL</span>
                     <h2 className='section-title'>Expertise</h2>
                     <span>From building clean interfaces with React and Tailwind to working with databases and secure code, </span>
                     <span className='block mb-10'>I combine thoughtful UI/UX design with reliable DevOps workflows to bring ideas to life.</span>
                 </div>
-                <div className='w-full xs:w-1/5'>
-                    <div className="flex justify-end">
-                        <div className='bg-white flex flex-col w-100 px-5 py-4 rounded-lg shadow-lg hover:-translate-y-1 transition ease-in-out'>
+                <div className='w-full sm:w-1/5'>
+                    <div className="w-full flex justify-end">
+                        <div className='bg-white flex flex-col w-full sm:w-100 px-5 py-4 rounded-lg shadow-lg hover:-translate-y-1 transition ease-in-out'>
                             <div className="flex gap-3 items-center justify-between">
                                 <span className='text-3xl sm:text-4xl font-semibold bg-linear-to-r from-[#5B97B8] via-[#5CB5B9] to-[#68CEB7] bg-clip-text text-transparent'>90%</span>
                                 <CircularProgress percentage={85} size={30} strokeWidth={4} />
@@ -65,9 +65,9 @@ function Skill() {
                 </div>
             </div>
             <div className='flex gap-5 flex-col'>
-                <div className='flex gap-5'>
-                    <div className='w-1/3 flex flex-col justify-between bg-white rounded-lg shadow-lg hover:-translate-y-1 transition ease-in-out p-5'>
-                        <div className='flex gap-5 items-center'>
+                <div className='flex gap-5 flex-wrap xl:flex-nowrap'>
+                    <div className='w-full xl:w-1/3  flex flex-col justify-between bg-white rounded-lg shadow-lg hover:-translate-y-1 transition ease-in-out p-5'>
+                        <div className='flex gap-5 items-center flex-col sm:flex-row'>
                             <div className='flex-center border h-13 border-black/10 p-3 rounded-lg shadow-lg'>
                                 <img className='w-8 h-8' src={pencilRuler} alt="pencil&Ruler" />
                             </div>
@@ -76,14 +76,14 @@ function Skill() {
                                 <span>Design Systems & Prototyping</span>
                             </div>
                         </div>
-                        <div className='py-35'>
-                            <img className='transition hover:-translate-y-1 hover:scale-101 ease-in-out' src={UXUI} alt="UxUi" />
+                        <div className='py-8 xl:py-35 flex-center'>
+                            <img className='w-82.75 transition hover:-translate-y-1 hover:scale-101 ease-in-out' src={UXUI} alt="UxUi" />
                         </div>
                         <span className='border w-fit border-black/10 rounded-full py-0.5 px-3 pb-1'>Component-driven design</span>
                     </div>
-                    <div className='w-1/3 flex gap-5 flex-col'>
+                    <div className='w-full md:w-[calc(50%-10px)] xl:w-1/3 flex gap-5 flex-col'>
                         <div className='bg-white rounded-lg shadow-lg hover:-translate-y-1 transition ease-in-out p-5'>
-                            <div className='flex gap-4 items-center'>
+                            <div className='flex gap-4 items-center flex-col sm:flex-row'>
                                 <div className='flex-center border h-13 border-black/10 p-2 rounded-lg shadow-lg'>
                                     <img className='w-10 h-10' src={monitor} alt="pencil&Ruler" />
                                 </div>
@@ -92,7 +92,7 @@ function Skill() {
                                     <span>Frontend & Full-Stack Apps</span>
                                 </div>
                             </div>
-                            <div className='flex flex-wrap gap-5 mt-7'>
+                            <div className='flex flex-wrap gap-5 py-8'>
                                 <div className='flex gap-2 border border-black/10 rounded-full shadow-lg px-4 py-1.5 w-fit hover:-translate-y-1 transition ease-in-out'>
                                     <img sizes='10' src={reactIcon} alt="reacticon" />
                                     <span>React.js</span>
@@ -134,9 +134,10 @@ function Skill() {
                                     <span>MongoDB</span>
                                 </div>
                             </div>
+                            <span className='w-fit border border-black/10 rounded-full py-0.5 px-3 pb-1'>Frontend & Backend Languages</span>
                         </div>
                         <div className='flex flex-col justify-between bg-white rounded-lg shadow-lg hover:-translate-y-1 transition ease-in-out p-5'>
-                            <div className='flex gap-4 items-center'>
+                            <div className='flex gap-4 items-center flex-col sm:flex-row'>
                                 <div className='flex-center border h-13 border-black/10 p-1 rounded-lg shadow-lg'>
                                     <img className='w-12 h-15' src={devOpsIcon} alt="pencil&Ruler" />
                                 </div>
@@ -145,14 +146,14 @@ function Skill() {
                                     <span>CI/CD, Docker, Git & Automation</span>
                                 </div>
                             </div>
-                            <div className='my-5'>
-                                <img className='rounded-lg transition hover:-translate-y-1 hover:scale-101 ease-in-out' src={devOpsImage} alt="devOps" />
+                            <div className='py-8 flex-center'>
+                                <img className='w-82.25 rounded-lg transition hover:-translate-y-1 hover:scale-101 ease-in-out' src={devOpsImage} alt="devOps" />
                             </div>
                             <span className='w-fit border border-black/10 rounded-full py-0.5 px-3 pb-1'>CI/CD & Cloud Orchestration</span>
                         </div>
                     </div>
-                    <div className='w-1/3 flex flex-col justify-between bg-white rounded-lg shadow-lg hover:-translate-y-1 transition ease-in-out p-5'>
-                        <div className='flex gap-5 items-center'>
+                    <div className='w-full md:w-[calc(50%-10px)] xl:w-1/3 flex flex-col justify-between bg-white rounded-lg shadow-lg hover:-translate-y-1 transition ease-in-out p-5'>
+                        <div className='flex gap-5 items-center flex-col sm:flex-row'>
                             <div className='flex-center border h-13 border-black/10 p-3 rounded-lg shadow-lg'>
                                 <img className='w-8 h-12' src={server} alt="server" />
                             </div>
@@ -161,7 +162,7 @@ function Skill() {
                                 <span>APIs, Backend Languages & Logic</span>
                             </div>
                         </div>
-                        <div>
+                        <div className='py-8'>
                             <div className='relative flex gap-4 hover:-translate-y-1 transition ease-in-out mb-20'>
                                 <div className='flex-center w-15 h-13 border border-black/20 p-2 rounded-lg shadow-lg'>
                                     <img className='w-12 h-6' src={nodeIcon} alt="node" />
@@ -179,7 +180,9 @@ function Skill() {
                                 <img className='absolute w-15 h-15 top-11.5 left-15 z-0' src={cornerArrow} alt="arrow" />
                                 <div className='absolute items-center left-27 top-17.5 flex gap-3 rounded-full border border-black/20 px-3 py-0.5'>
                                     <img className='w-4 h-5' src={serverWhiteIcon} alt="server" />
-                                    <span className='text-black/50'><small>Database/ Microservice</small></span>
+                                    <span className='text-black/50 hidden lg:block'><small>Database/ Microservice</small></span>
+                                    <span className='text-black/50 hidden sm:block lg:hidden'><small>Database/Microservice</small></span>
+                                    <span className='text-black/50 block sm:hidden'><small>Database</small></span>
                                 </div>
                             </div>
                             <div className='relative flex gap-4 mt-10 hover:-translate-y-1 transition ease-in-out mb-20'>
@@ -199,7 +202,8 @@ function Skill() {
                                 <img className='absolute w-15 h-15 top-11.5 left-15 z-0' src={cornerArrow} alt="arrow" />
                                 <div className='absolute items-center left-27 top-17.5 flex gap-3 rounded-full border border-black/20 px-3 py-0.5'>
                                     <img className='w-4 h-5' src={serverWhiteIcon} alt="server" />
-                                    <span className='text-black/50'><small>REST APIs & Microservices</small></span>
+                                    <span className='text-black/50 hidden lg:block'><small>REST APIs & Microservices</small></span>
+                                    <span className='text-black/50 block lg:hidden'><small>REST APIs</small></span>
                                 </div>
                             </div>
                             <div className='flex gap-4 mt-10 hover:-translate-y-1 transition ease-in-out'>
@@ -277,7 +281,7 @@ function Skill() {
                         </div>
                     </div>
                     <div className='flex gap-5 flex-row-reverse flex-wrap xl:flex-nowrap'>
-                        <div className='w-full md:w-1/3 md:order-2 grow-2  flex border items-center border-black/20 rounded-lg justify-between py-2 px-5 shadow-lg hover:-translate-y-1 transition ease-in-out'>
+                        <div className='w-full md:w-1/3 md:order-2 grow  flex border items-center border-black/20 rounded-lg justify-between py-2 px-5 shadow-lg hover:-translate-y-1 transition ease-in-out'>
                             <div className='flex gap-3 items-center'>
                                 <img className='w-8 h-8' src={gitIcon} alt="git" />
                                 <span>Git</span>
@@ -319,7 +323,7 @@ function Skill() {
                                 <div className='w-100/130 h-2 rounded-full bg-linear-to-r from-[#5B97B8] via-[#5CB5B9] to-[#68CEB7] absolute top-0'></div>
                             </div>
                         </div>
-                        <div className='w-full md:w-1/3 grow-2 flex border items-center border-black/20 rounded-lg justify-between py-2 px-5 shadow-lg hover:-translate-y-1 transition ease-in-out'>
+                        <div className='w-full md:w-1/3 grow flex border items-center border-black/20 rounded-lg justify-between py-2 px-5 shadow-lg hover:-translate-y-1 transition ease-in-out'>
                             <div className='flex gap-3 items-center'>
                                 <img className='w-8 h-8' src={kubernetesIcon} alt="git" />
                                 <span>Kubernetes</span>

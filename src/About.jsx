@@ -27,9 +27,9 @@ function About() {
                 <div className='w-full xl:w-3/5 flex flex-col gap-5'>
                     <div className='h-fit bg-white flex-col p-5 rounded-lg shadow-lg hover:-translate-y-1 transition'>
                         <div className='mb-4 rounded-full bg-black/10 py-0.5 px-3 w-fit'>ABOUT ME</div>
-                        <h2 className='text-4xl card-title pb-2'>Building secure,</h2>
-                        <h2 className='text-4xl card-title pb-2 -mt-2'>human-centric web</h2>
-                        <h2 className='text-4xl card-title pb-2 -mt-2'>experiences.</h2>
+                        <h2 className='text-3xl sm:text-4xl card-title pb-2'>Building secure,</h2>
+                        <h2 className='text-3xl sm:text-4xl card-title pb-2 -mt-2'>human-centric web</h2>
+                        <h2 className='text-3xl sm:text-4xl card-title pb-2 -mt-2'>experiences.</h2>
                         <p className='mt-2 grow'>
                             Hi, I'm Sey. A third-year Computer Science student at the Royal University of Phnom Penh (RUPP) with a passion for web development, security, and creating impactful digital experiences. I focus on writing clean, efficient code to solve real-world problems. Currently exploring modern full-stack architectures and cybersecurity.
                         </p>
@@ -41,7 +41,7 @@ function About() {
                             <span>Years IT</span>
                         </div>
                         <div className='w-full sm:w-1/3 xs:-order-1 sm:order-2 flex gap-2.5 p-5 bg-white rounded-lg flex-center shadow-lg hover:-translate-y-1 transition'>
-                            <img className='w-7 h-7' src={securityIcon} alt="security" />
+                            <img className='w-6 h-7' src={securityIcon} alt="security" />
                             <span>Full-Stack & Security</span>
                         </div>
                         <div className='w-full xs:w-1/3 grow flex sm:order-3 gap-2 p-5 bg-white rounded-lg flex-center shadow-lg hover:-translate-y-1 transition'>
